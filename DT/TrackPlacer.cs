@@ -639,6 +639,7 @@ public static class TrackPlacer
             if(track==null)continue;
             track.curve.transform.parent = track.transform;
             track.transform.SetParent(AllTracksPatch.railwayParent);
+            track.gameObject.SetActive(true);
         }
     }
     
