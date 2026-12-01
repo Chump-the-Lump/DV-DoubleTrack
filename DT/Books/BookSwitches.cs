@@ -3,13 +3,18 @@ using UnityEngine;
 namespace DoubleTrack.Books;
 
 /// <summary>
-/// Double Track's switches a drawing names, each found in this world by its id and its place
-/// (in the map frame, within 3 m), with its index in the registry's ordered junctions: the index
-/// a book's touch cell names. Double Track's junctions follow the stock ones in that order, so
-/// the stock cells keep their switches.
+/// Double Track's switches a drawing names, each found in this world by its id and, among
+/// switches sharing an id, the one nearest its drawn place (in the map frame), with its index in
+/// the registry's ordered junctions: the index a book's touch cell names. Double Track's junctions
+/// follow the stock ones in that order, so the stock cells keep their switches. A switch found
+/// more than <see cref="DriftWarning"/> from its drawn place is still used, with a warning in the
+/// log: the drawing may be out of date for this target.csv.
 /// </summary>
 internal sealed class BookSwitches
 {
+    /// <summary>How far a found switch may stand from its drawn place before the log warns, in metres.</summary>
+    private const float DriftWarning = 3f;
+
     public readonly Dictionary<string, Junction> Junctions = new();
     public readonly Dictionary<string, int> Indices = new();
     private RailTrackRegistryBase? registry;
@@ -53,6 +58,8 @@ internal sealed class BookSwitches
             }
             if (best == null)
                 return $"switch {key} not found";
+            if (bestGap > DriftWarning)
+                Book.Warn($"switch {key} ({id}) is {bestGap:F0} m from where the drawing has it; the drawing may be out of date for this target.csv");
             if (!index.TryGetValue(best, out var at))
                 return $"switch {key} is not among the ordered junctions";
             if (Junctions.TryGetValue(key, out var had))
