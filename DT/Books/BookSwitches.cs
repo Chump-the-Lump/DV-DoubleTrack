@@ -51,8 +51,8 @@ internal sealed class BookSwitches
                     bestGap = gap;
                 }
             }
-            if (best == null || bestGap > 3f)
-                return $"switch {key} not found{(best != null ? $" (nearest {bestGap:F1} m away)" : "")}";
+            if (best == null)
+                return $"switch {key} not found";
             if (!index.TryGetValue(best, out var at))
                 return $"switch {key} is not among the ordered junctions";
             if (Junctions.TryGetValue(key, out var had))
