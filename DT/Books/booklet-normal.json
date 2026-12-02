@@ -162,12 +162,12 @@
    "name": "[SM-A]",
    "clear": [[7, 4], [7, 5]],
    "tiles": [
-    {"sprite": "SM-TracksSwitchDivergingR", "x": 350, "y": 200, "rot": 90},
+    {"sprite": "SM-TracksSwitchDivergingL", "x": 350, "y": 200, "rot": 270},
     {"sprite": "SM-Switch", "x": 350, "y": 200, "rot": 0},
     {"sprite": "SM-TracksExit", "x": 350, "y": 250, "rot": 0}
    ],
    "moves": [],
-   "switches": {"DT-HUMP-IN": {"id": "DT-HUMP-IN", "pos": [8099.21, 131.69, 7593.02], "cell": [7, 22]}}
+   "switches": {"DT-HUMP-IN": {"id": "DT-HUMP-IN", "pos": [8254.09, 130.55, 7768.59], "cell": [7, 22]}}
   },
   {
    "index": 57,
@@ -376,7 +376,7 @@
    {"sprite": "SM-Switch", "x": 550, "y": 0, "rot": 0},
    {"sprite": "SM-TracksDiagonal", "x": 550, "y": 50, "rot": 270},
    {"sprite": "SM-TracksExit", "x": 600, "y": -50, "rot": 0},
-   {"sprite": "SM-TracksSwitchDivergingR", "x": 600, "y": 0, "rot": 180},
+   {"sprite": "SM-TracksSwitchDivergingL", "x": 600, "y": 0, "rot": 0},
    {"sprite": "SM-Switch", "x": 600, "y": 0, "rot": 0},
    {"sprite": "SM-TracksExit", "x": 600, "y": 50, "rot": 0}
   ],
@@ -391,19 +391,19 @@
   ],
   "switches": {
    "DT-HUMP-OUT": {"id": "DT-HUMP-OUT", "pos": [7553.89, 131.98, 6975.12], "cell": [11, 3]},
-   "DT-HUMP-OL": {"id": "DT-HUMP-OL", "pos": [7579.18, 131.98, 7124.96], "cell": [11, 4]},
-   "DT-HUMP-IR": {"id": "DT-HUMP-IR", "pos": [7596.31, 131.98, 7144.36], "cell": [11, 5]},
-   "DT-HUMP-OL1": {"id": "DT-HUMP-OL1", "pos": [7603.99, 131.98, 7148.3], "cell": [12, 5]},
-   "DT-HUMP-OL2": {"id": "DT-HUMP-OL2", "pos": [7629.65, 131.98, 7170.6], "cell": [13, 6]},
-   "DT-HUMP-IR1": {"id": "DT-HUMP-IR1", "pos": [7616.4, 131.98, 7171.87], "cell": [10, 6]},
-   "DT-HUMP-IR2": {"id": "DT-HUMP-IR2", "pos": [7635.32, 131.98, 7200.12], "cell": [9, 7]},
-   "DT-HUMP-IN": {"id": "DT-HUMP-IN", "pos": [8099.21, 131.69, 7593.02], "cell": [11, 27]},
-   "DT-HUMP-OR": {"id": "DT-HUMP-OR", "pos": [7904.8, 131.98, 7493.79], "cell": [11, 26]},
-   "DT-HUMP-IL": {"id": "DT-HUMP-IL", "pos": [7884.95, 131.98, 7471.3], "cell": [11, 25]},
-   "DT-HUMP-IL1": {"id": "DT-HUMP-IL1", "pos": [7864.87, 131.98, 7443.79], "cell": [12, 24]},
-   "DT-HUMP-IL2": {"id": "DT-HUMP-IL2", "pos": [7845.95, 131.98, 7415.54], "cell": [13, 23]},
-   "DT-HUMP-OR1": {"id": "DT-HUMP-OR1", "pos": [7880.0, 131.98, 7470.45], "cell": [10, 25]},
-   "DT-HUMP-OR2": {"id": "DT-HUMP-OR2", "pos": [7854.33, 131.98, 7448.15], "cell": [9, 24]}
+   "DT-HUMP-OL": {"id": "DT-HUMP-OL", "pos": [7567.94, 131.98, 7134.89], "cell": [11, 4]},
+   "DT-HUMP-IR": {"id": "DT-HUMP-IR", "pos": [7585.89, 131.98, 7155.23], "cell": [11, 5]},
+   "DT-HUMP-OL1": {"id": "DT-HUMP-OL1", "pos": [7592.74, 131.98, 7158.23], "cell": [12, 5]},
+   "DT-HUMP-OL2": {"id": "DT-HUMP-OL2", "pos": [7618.38, 131.98, 7180.56], "cell": [13, 6]},
+   "DT-HUMP-IR1": {"id": "DT-HUMP-IR1", "pos": [7605.96, 131.98, 7182.75], "cell": [10, 6]},
+   "DT-HUMP-IR2": {"id": "DT-HUMP-IR2", "pos": [7624.87, 131.98, 7211.0], "cell": [9, 7]},
+   "DT-HUMP-IN": {"id": "DT-HUMP-IN", "pos": [8254.09, 130.55, 7768.59], "cell": [11, 27]},
+   "DT-HUMP-OR": {"id": "DT-HUMP-OR", "pos": [8190.56, 131.98, 7840.71], "cell": [11, 26]},
+   "DT-HUMP-IL": {"id": "DT-HUMP-IL", "pos": [8170.7, 131.98, 7818.22], "cell": [11, 25]},
+   "DT-HUMP-IL1": {"id": "DT-HUMP-IL1", "pos": [8150.62, 131.98, 7790.72], "cell": [12, 24]},
+   "DT-HUMP-IL2": {"id": "DT-HUMP-IL2", "pos": [8131.7, 131.98, 7762.47], "cell": [13, 23]},
+   "DT-HUMP-OR1": {"id": "DT-HUMP-OR1", "pos": [8165.76, 131.98, 7817.37], "cell": [10, 25]},
+   "DT-HUMP-OR2": {"id": "DT-HUMP-OR2", "pos": [8140.11, 131.98, 7795.05], "cell": [9, 24]}
   }
  }
 }
